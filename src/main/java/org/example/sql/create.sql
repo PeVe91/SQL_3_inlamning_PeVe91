@@ -28,3 +28,15 @@ create table workout_class (
     foreign key (instructor_id) references instructor (id),
     check (max_spots > 0)
 );
+
+insert into instructor (name, phone)
+values
+    ('Worgen Druid', '0700000000'),
+    ('Human Paladin', '0701111111');
+
+insert into workout_class (name, weekday, start_time, max_spots, instructor_id)
+values
+    ('Bear Form Strength', 'MONDAY', '09:00:00', 15, 1),
+    ('Cat Form Cardio', 'MONDAY', '14:30:00', 20, 1),
+    ('Moonkin Yoga', 'WEDNESDAY', '10:00:00', 12, 1),
+    ('Travel Form Endurance', 'FRIDAY', '16:00:00', 25, 1);
