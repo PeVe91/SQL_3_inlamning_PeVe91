@@ -1,6 +1,8 @@
 package org.example.jpa;
 
 import jakarta.persistence.*;
+
+import java.util.ArrayList;
 import java.util.List;
 
     @Entity
@@ -13,8 +15,8 @@ public class Instructor {
     private Integer id;
     private String name;
     private String phone;
-        @OneToMany
-    private List<WorkoutClass> workoutClasses;
+        @OneToMany(mappedBy = "instructor")
+    private List<WorkoutClass> workoutClasses = new ArrayList<>();
 
 
     public Integer getId() {
