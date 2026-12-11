@@ -35,4 +35,28 @@ public class WorkoutClass {
     public void setId(Integer id) {
             this.id = id;
         }
-}
+    public String getName() {
+            return name;
+        }
+    public void setName(String name) {
+            this.name = name;
+        }
+    public DayOfWeek getWeekday() {
+            return weekday;
+        }
+    public void setWeekday(DayOfWeek weekday) {
+            this.weekday = weekday;
+        }
+    public LocalTime getStartTime() {
+            return startTime;
+        }
+    public void setStartTime(LocalTime startTime) {
+            this.startTime = startTime;
+        }
+    public int getMaxSpots() {
+            return maxSpots;
+        }
+    public void setMaxSpots(int maxSpots) {
+            this.maxSpots = maxSpots;
+        }
+    }
